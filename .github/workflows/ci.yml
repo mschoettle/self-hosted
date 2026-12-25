@@ -28,7 +28,7 @@ jobs:
         id: setup-uv
         with:
           # renovate: datasource=pypi depName=uv
-          version: "0.13.13"
+          version: "0.14.0"
       - uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
         with:
           # renovate: datasource=pypi depName=prek
@@ -45,7 +45,7 @@ jobs:
         id: setup-uv
         with:
           # renovate: datasource=pypi depName=uv
-          version: "0.13.13"
+          version: "0.14.0"
       - name: Set up Docker Compose
         uses: docker/setup-compose-action@54042514f505b273907334ae2b9cdbb9a0213c1a # v2.4.0
         with:
